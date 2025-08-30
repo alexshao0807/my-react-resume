@@ -1,0 +1,45 @@
+.resume-container {
+  font-family: "Microsoft JhengHei", sans-serif;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.resume-header .banner {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.profile-section {
+  margin-top: 20px;
+}
+
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 10px 0;
+}
+
+.about-section, .skills-section, .contact-section {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.skills-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.skills-section li {
+  background: #f0f0f0;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.resume-footer {
+  margin-top: 40px;
+}
